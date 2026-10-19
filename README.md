@@ -13,7 +13,7 @@ Welcome to my GitHub profile. I am dedicated to open-source development, shader 
 
 ### Projects
 
-- **[FrIEP](https://github.com/papadanku/FrIEP)**: Pseudo-open-source tools that I developed for my 925.
+- **[FreePsych](https://github.com/papadanku/FreePsych)**: Pseudo-open-source tools that I developed for my 925.
 - **[CShade](https://github.com/papadanku/CShade)**: A ReShade shader library containing various effects.
 - **[CSkills](https://github.com/papadanku/CSkills)**: Agentic AI skills that I use for my projects (ReShade, Project Reality, YouTube).
 - **[ReadShade](https://github.com/ReadShade/ReadShade)**: A documentation site for ReShade. Written with agentic AI.
