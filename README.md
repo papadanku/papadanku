@@ -19,6 +19,7 @@ Welcome to my GitHub profile. I am dedicated to open-source development, shader 
 - **[ReadShade](https://github.com/ReadShade/ReadShade)**: A documentation site for ReShade. Written with agentic AI.
 - **[RealityDocs](https://gitlab.com/realitymod/public/RealityDocs)**: A modern documentation site for Project Reality: Battlefield 2. Written with agentic AI.
 - **[RealityShaders](https://github.com/realitymod/RealityShaders)**: Shader updates for Project Reality: Battlefield 2.
+- **[RealitySkills](https://gitlab.com/realitymod/public/realityskills)**: Agentic AI skills that I created for the Project Reality Team.
 - **[ShaderCells](https://github.com/papadanku/ShaderCells)**: Resource files for AI agents for learning ReShadeFX and developing ReShadeFX shaders.
 
 ### Works
