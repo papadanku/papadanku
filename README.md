@@ -9,7 +9,7 @@ Welcome to my GitHub profile. I am dedicated to open-source development, shader 
 
 - Contributed to the development, assisted new contributors, and managed community updates.
 - Implemented features in HLSL and Python.
-- **Maintained**: RealityDocs, RealityShaders, and RealityUDL.
+- **Maintained**: RealityDocs, RealityShaders, RealitySkills, and RealityUDL.
 
 ### Projects
 
